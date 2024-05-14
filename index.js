@@ -467,7 +467,7 @@ function handleKeyPress(event) {
       moveTetromino("down");
       drop.play();
       break;
-    case 38:
+    case 38:  
       rotateTetromino();
       drop.play();
       break;
@@ -546,7 +546,7 @@ function restartGam() {
 }
 // Fonction pour faire descendre instantanément le tétraminos jusqu'au bas du plateau de jeu
 function dropTetromino() {
-  if (!gameoverr) {
+  if (gameoverr) {
     return
   }
   if (!gameTemp) {
